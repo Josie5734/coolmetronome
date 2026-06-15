@@ -1,0 +1,11 @@
+.circle {
+  height: 100px;
+  width: 100px;
+  background-color: #c4b5fd;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.active {
+  background-color: #8b5cf6;
+}
